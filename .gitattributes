@@ -1,0 +1,4 @@
+# GitHub Linguist classification for accurate repository language breakdown
+*.rs linguist-detectable=true
+*.md linguist-documentation
+Cargo.lock linguist-generated
