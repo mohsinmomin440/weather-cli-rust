@@ -1,0 +1,9 @@
+# Rust / Cargo build outputs
+/target/
+**/*.rs.bk
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.env
