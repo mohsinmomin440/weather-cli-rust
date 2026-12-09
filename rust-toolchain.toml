@@ -1,0 +1,4 @@
+# Pins the self-contained Windows GNU toolchain so builds and linking work
+# out of the box on Windows without requiring Visual Studio C++ Build Tools.
+[toolchain]
+channel = "stable-x86_64-pc-windows-gnu"
